@@ -1,18 +1,21 @@
-# Holly Anderson Realty
+<p align="center">
+  <img src="banner.png" alt="Holly Anderson Real Estate" width="100%">
+</p>
 
-Straight answers from a local.
+<h3 align="center">Straight answers from a local.</h3>
 
+<p align="center">
 I'm Holly Anderson, a REALTOR® with Keller Williams Rivertown, helping people buy and sell homes in Hudsonville and across West Michigan. I also work with lakeshore buyers and investors along the Lake Michigan coast.
+</p>
 
-- **Website:** [hollyandersonrealty.com](https://hollyandersonrealty.com)
-- **Keller Williams profile:** [hollyanderson.kw.com](https://hollyanderson.kw.com/)
+<p align="center">
+  <a href="https://hollyandersonrealty.com"><strong>hollyandersonrealty.com</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://hollyanderson.kw.com/"><strong>Keller Williams profile</strong></a>
+</p>
 
-## About the website
+<br>
 
-The site is built with [Astro](https://astro.build) and runs on Cloudflare Workers. Every change goes through a pull request, and merging to `main` publishes it automatically.
-
-Updates are made with Claude Code. The `website` repository carries its own instructions in `CLAUDE.md`, and `docs/holly-guide.md` walks through how to ask for a change.
-
----
-
+<p align="center"><sub>
 Holly Anderson, REALTOR®, Keller Williams Rivertown. Each Keller Williams office is independently owned and operated. Equal Housing Opportunity.
+</sub></p>
