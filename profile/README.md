@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Holly Anderson Real Estate" width="100%">
+  <img src="https://raw.githubusercontent.com/Holly-Anderson-Real-Estate/.github/main/profile/banner.png" alt="Holly Anderson Real Estate" width="100%">
 </p>
 
 <h3 align="center">Straight answers from a local.</h3>
