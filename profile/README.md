@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Holly Anderson Realty" width="100%">
+  <img src="banner.png" alt="Holly Anderson Real Estate" width="100%">
 </p>
 
 <h3 align="center">Straight answers from a local.</h3>
@@ -9,7 +9,7 @@ I'm Holly Anderson, a REALTOR® with Keller Williams Rivertown, helping people b
 </p>
 
 <p align="center">
-  <a href="https://hollyandersonrealty.com"><strong>hollyandersonrealty.com</strong></a>
+  <a href="https://hollyandersonrealestate.com"><strong>hollyandersonrealestate.com</strong></a>
   &nbsp;·&nbsp;
   <a href="https://hollyanderson.kw.com/"><strong>Keller Williams profile</strong></a>
 </p>
